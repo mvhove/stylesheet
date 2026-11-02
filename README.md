@@ -1,5 +1,5 @@
 
-# Stylesheet 1.0.0
+# Stylesheet 1.0.1
 
 # Table of Contents
 
@@ -84,13 +84,30 @@ Closed compounds are to be used when a given common expression no longer feels l
 House forms include, yet are hardly limited to:
 
 **stylesheet  
+styleguide  
 datapoint  
+dataset  
 whitepaper  
 artform  
 ebike  
+ecommerce  
 factcheck, factchecker, factchecking  
 phonebank, phonebanker, phonebanking  
-textbank, textbanking**
+textbank, textbanking  
+websearch, websearching  
+wellbeing  
+videogame  
+nevermind  
+downballot  
+styleguide  
+doorknocker, doorknocking  
+pollsite  
+timeframe  
+longform  
+shortform  
+copyedit, copyeditor, copyediting  
+footsoldier
+**
 
 With all that said, a good heuristic is if the compounded word looks way too gimmicky or draws attention to itself in a way detrimental to the reader, it was a mistake. Discretion advised.
 
@@ -133,12 +150,12 @@ This should not be applied universally simply because a word begins with these p
 
 Where parallel compounds share a final element, use a suspended hyphen:
 
-> pre- and post-election polling
+> pre- and post-election polling  
 > two- and three-point swings
 
 Where a prefix modifies an open compound or some other unit of multiple words, use an en dash in place of an ordinary hyphen where it clarifies structure:
 
-> post–New Deal
+> post–New Deal  
 > pre–World War II
 
 ### Antisemitism
@@ -258,7 +275,9 @@ level -> levelled, levelling, leveller
 total -> totalling, totalled  
 dial -> dialling, dialled, dialler  
 trial -> trialling, trialled, trialler  
-initial -> initialling, initialled**
+initial -> initialling, initialled  
+spiral -> spiralling, spiralled  
+pencil -> pencilling, pencilled**
 
 Also:
 
@@ -281,7 +300,8 @@ transferrable
 referrable  
 inferrable  
 conferrable  
-deferrable**
+deferrable  
+doxxed**
 
 This rule is importantly **selective among existing spellings**. Ngram or the styleguides used in other countries can be consulted for what forms actually exist.
 
@@ -428,8 +448,8 @@ File extensions, when referred to in running prose, retain a period:
 
 They are pluralized and made possessive in normal fashion:
 
-> "…too many .pdfs about…"
-> "…the .pdf's point was not to…"
+> "…too many .pdfs about…"  
+> "…the .pdf's point was not to…"  
 > "The .css' style is…"
 
 # 3. Punctuation and Typographic Rhythm
@@ -462,7 +482,7 @@ August 23rd–25th
 31–21  
 5–4**
 
-They may also be used to join coordinate terms when neither element straightforwardly modifies another:
+They are also used to join coordinate terms when neither element straightforwardly modifies another:
 
 **Mamdani–Cuomo race  
 labor–management relations  
