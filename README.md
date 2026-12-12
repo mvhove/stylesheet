@@ -106,8 +106,7 @@ timeframe
 longform  
 shortform  
 copyedit, copyeditor, copyediting  
-footsoldier
-**
+footsoldier**
 
 With all that said, a good heuristic is if the compounded word looks way too gimmicky or draws attention to itself in a way detrimental to the reader, it was a mistake. Discretion advised.
 
