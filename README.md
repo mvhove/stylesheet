@@ -1,5 +1,5 @@
 
-# Stylesheet 1.0.1
+# Stylesheet 1.0.2
 
 # Table of Contents
 
@@ -179,7 +179,8 @@ Prefer:
 
 **grey  
 moustache  
-advisor  
+advisor
+protestor
 preventive  
 adapter  
 alright  
@@ -240,22 +241,6 @@ Sometimes different dialects of English or even dated forms preserve a useful di
 **licence**: noun
 
 Some are a bit more jarring to readers and should be used only after thirty seconds of contemplation.
-
-Generally reject:
-
-### story/storey
-
-*story*: narrative, account  
-*storey*: level of a building
-
-And:
-
-### meter/metre
-
-*meter*: instrument that takes a measurement  
-*metre*: metric unit of length
-
-To paraphrase back in 1.1: if it looks gimmicky enough to draw unwarranted attention to itself, it was a mistake.
 
 ## 2.4. Consonant doubling
 
